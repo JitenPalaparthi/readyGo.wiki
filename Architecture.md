@@ -9,4 +9,11 @@
 ### According to the above diagram here are the steps.
 
 Step 1. User gives a .json or .yaml configuration file through readyGo CLI. ``` readyGo apply -f config.json ```
+
 Step 2. The configuration processor or engine takes the input document and loads it into the generate engine through in memory key/value storage(This step is done by Generate engine with the help of configuration)
+
+Step 3. The mappings processor or engine takes the mappings.json file(stored inside the binary), loads it into in memory key/value storage. This key/value storage data is used by generate engine to generate files based on mappings.
+
+Step 4. The generate engine takes input from configuration key/value data and mappings key/value data and generate Directories & Single Files based on templates and Multiple Files based on templates.
+
+Step 5. The output is generated as golang project directory and respective files for the type of the project to run.
