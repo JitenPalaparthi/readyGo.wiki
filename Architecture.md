@@ -13,12 +13,12 @@
 
 Step 1. User gives a .json or .yaml configuration file through readyGo CLI. ``` readyGo apply -f config.json ```
 
-Step 2. The configuration processor or engine takes the input document and loads it into the generate engine through in memory key/value storage(This step is done by Generate engine with the help of configuration)
+Step 2. The config component takes the input config file(step 1) and loads it into the generate component through in memory key/value storage(This step is done by Generate component with the help of config)
 
-Step 3. The mappings processor or engine takes the mappings.json file(stored inside the binary), loads it into in memory key/value storage. This key/value storage data is used by generate engine to generate files based on mappings.
+Step 3. The mappings component takes the mappings.json file(stored inside the binary), loads it into in memory key/value storage. This key/value storage data is used by generate component to generate files based on mappings.
 
-Step 4. It is a box component.It contains config, template and static files that are used by mappings and generate component.
+Step 4. It is a box component(file store).It contains config, template and static files that are used by mappings and generate component.
 
-Step 5. The generate processor/engine generates full golang project. The input for generate is mappings, templates ,static files and the the data captured and stored as key/value in memory by config file(user input). Templates also need data to fill and create single and multiple files. Data for templates comes from config file so that generate creates templates files as well.
+Step 5. The generate component generates full golang project. The input for generate is mappings, templates ,static files and the the data captured and stored as key/value in memory by config file(user input). Templates also need data to fill and create single and multiple files. Data for templates comes from config file so that generate creates templates files as well.
 
 Step 6. The output is generated as golang project directory and respective files for the type of the project(http_mongo,http_sql or grpc etc) to run.
