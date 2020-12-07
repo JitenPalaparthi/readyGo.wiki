@@ -9,7 +9,7 @@
 5. Static files : Static files are the files that will be copied as it is. Inside mappings they have to be specified which source file to be copied to which destination for each type of the project (http_mongo or http_sql etc).
 6. Mappings file : mappings.json file contains all mappings.Mappings are for directory creation, static files creation to respective directories and template files(single and multiple) files creation and copy to respective directories. mappings.json is stored in box/configs/mappings.json.
 
-### According to the above diagram here are the steps.
+### According to the above diagram here is the step by step explanation
 
 Step 1. User gives a .json or .yaml configuration file through readyGo CLI. ``` readyGo apply -f config.json ```
 
