@@ -1,0 +1,329 @@
+# Configuration Samples
+
+- There are **two kinds of configurations** in **readyGo** project.
+
+    1. **Configs:** Configuration file that has to be applied to generate applications using readyGo cli.
+
+    2. **Mappings:** Configuration that is used for the pipeline mappings for each specific type of the project.This configuration is used by the template developer, currently the developers developing readyGo project.The name of the file is mappings.json. This will not be applied but developer can change it according to file generation requirements.Changing of mappings happen in rare cases as and when developer has a special requirement in their project.
+
+- readyGo supports **json** and **yaml** configurations.
+
+- Here is the simple **json configuration for http & mongo** project for 1st kind of configuration.
+
+``` json
+{
+  "version": "0.1",
+  "kind": "http",
+  "project": "mongo_sample",
+  "databaseSpec": {
+    "kind": "mongo",
+    "connectionString": "mongodb://localhost:27017",
+    "name": "sample"
+  },
+  "apiSpec": {
+    "kind": "http",
+    "port": "8082",
+    "version": "v1"
+  },
+  "models": [
+    {
+      "name": "person",
+      "fields": [
+        {
+          "name": "name",
+          "type": "string",
+          "isKey": true
+        },
+        {
+          "name": "email",
+          "type": "string",
+          "validateExp": "[a-zA-Z0-9]",
+          "isKey": true
+        },
+        {
+          "name": "mobile",
+          "type": "string"
+        },
+        {
+          "name": "status",
+          "type": "string"
+        },
+        {
+          "name": "last_Modified",
+          "type": "string"
+        }
+      ]
+    }
+  ]
+}
+```
+
+### Here is the simple yaml configuration for http | mongo project
+
+
+``` yaml
+---
+version: '0.1'
+kind: http
+project: mongo_sample
+databaseSpec:
+  kind: mongo
+  connectionString: mongodb://localhost:27017
+  name: sample
+apiSpec:
+  kind: http
+  port: '8082'
+  version: v1
+models:
+- name: person
+  fields:
+  - name: name
+    type: string
+    isKey: true
+  - name: email
+    type: string
+    validateExp: "[a-zA-Z0-9]"
+    isKey: true
+  - name: mobile
+    type: string
+  - name: status
+    type: string
+  - name: last_Modified
+    type: string
+```
+
+### Here is the simple json configuration for http | sql project
+
+``` json
+{
+  "version": "0.1",
+  "kind": "http",
+  "project": "sql_sample",
+  "databaseSpec": {
+    "kind": "sql",
+    "connectionString": "user=jiten  password=admin host=localhost port=5432 dbname=sample",
+    "name": "sample"
+  },
+  "apiSpec": {
+    "kind": "http",
+    "port": "8083",
+    "version": "v1"
+  },
+  "models": [
+    {
+      "name": "person",
+      "fields": [
+        {
+          "name": "name",
+          "type": "string",
+          "isKey": true
+        },
+        {
+          "name": "email",
+          "type": "string",
+          "validateExp": "[a-zA-Z0-9]",
+          "isKey": true
+        },
+        {
+          "name": "mobile",
+          "type": "string"
+        },
+        {
+          "name": "status",
+          "type": "string"
+        },
+        {
+          "name": "last_Modified",
+          "type": "string"
+        }
+      ]
+    }
+  ]
+}
+```
+
+### Here is the simple yaml configuration for http | sql project
+
+``` yaml
+---
+version: '0.1'
+kind: http
+project: sql_sample
+databaseSpec:
+  kind: sql
+  connectionString: user=jiten  password=admin host=localhost port=5432 dbname=sample
+  name: sample
+apiSpec:
+  kind: http
+  port: '8083'
+  version: v1
+models:
+- name: person
+  fields:
+  - name: name
+    type: string
+    isKey: true
+  - name: email
+    type: string
+    validateExp: "[a-zA-Z0-9]"
+    isKey: true
+  - name: mobile
+    type: string
+  - name: status
+    type: string
+  - name: last_Modified
+    type: string
+```
+_json to yaml conversion online. The credit goes to https://www.json2yaml.com/_
+
+- Here is the sample mappings configuration **mappings.json file** for 2st kind of configuration.
+
+``` json
+{
+    "http_mongo": [
+        {
+            "opType": "directories",
+            "src": "models",
+            "dst": ""
+        },
+        {
+            "opType": "directories",
+            "src": "interfaces",
+            "dst": ""
+        },
+        {
+            "opType": "directories", 
+            "src": "database",
+            "dst": ""
+        },
+        {
+            "opType": "directories",
+            "src": "handlers",
+            "dst": ""
+        },
+        {
+            "opType": "static-files",
+            "src": "static/databases/mongo/database.static",
+            "dst": "database/database.go"
+        },
+        {
+            "opType": "static-files",
+            "src": "static/containers/Dockerfile",
+            "dst": "Dockerfile"
+        },
+        {
+            "opType": "static-files",
+            "src": "static/helper/helper.static",
+            "dst": "helper/helper.go"
+        },
+        {
+            "opType": "multiple-file-templates",
+            "src": "templates/models",
+            "dst": "models"
+        },
+        {
+            "opType": "multiple-file-templates",
+            "src": "templates/interfaces",
+            "dst": "interfaces"
+        },
+        {
+            "opType": "multiple-file-templates",
+            "src": "templates/database/mongo/db",
+            "dst": "database"
+        },
+        {
+            "opType": "multiple-file-templates",
+            "src": "templates/http/handlers",
+            "dst": "handlers"
+        },
+        {
+            "opType": "single-file-templates",
+            "src": "templates/config",
+            "dst": "application.json"
+        },
+        {
+            "opType": "single-file-templates",
+            "src": "templates/main",
+            "dst": "main.go"
+        },
+        {
+            "opType": "single-file-templates",
+            "src": "templates/docker-compose",
+            "dst": "docker-compose.yaml"
+        }
+    ],
+    "http_sql_pg": [
+        {
+            "opType": "directories",
+            "src": "models",
+            "dst": ""
+        },
+        {
+            "opType": "directories",
+            "src": "interfaces",
+            "dst": ""
+        },
+        {
+            "opType": "directories", 
+            "src": "database",
+            "dst": ""
+        },
+        {
+            "opType": "directories",
+            "src": "handlers",
+            "dst": ""
+        },
+        {
+            "opType": "static-files",
+            "src": "static/databases/sql/postgres/database.static",
+            "dst": "database/database.go"
+        },
+        {
+            "opType": "static-files",
+            "src": "static/containers/Dockerfile",
+            "dst": "Dockerfile"
+        },
+        {
+            "opType": "static-files",
+            "src": "static/helper/helper.static",
+            "dst": "helper/helper.go"
+        },
+        {
+            "opType": "multiple-file-templates",
+            "src": "templates/models",
+            "dst": "models"
+        },
+        {
+            "opType": "multiple-file-templates",
+            "src": "templates/interfaces",
+            "dst": "interfaces"
+        },
+        {
+            "opType": "multiple-file-templates",
+            "src": "templates/database/sql/db",
+            "dst": "database"
+        },
+        {
+            "opType": "multiple-file-templates",
+            "src": "templates/http/handlers",
+            "dst": "handlers"
+        },
+        {
+            "opType": "single-file-templates",
+            "src": "templates/config",
+            "dst": "application.json"
+        },
+        {
+            "opType": "single-file-templates",
+            "src": "templates/main",
+            "dst": "main.go"
+        },
+        {
+            "opType": "single-file-templates",
+            "src": "templates/docker-compose",
+            "dst": "docker-compose.yaml"
+        }
+    ]
+}
+```
+*Note:Explanation of config and mapping files are in the architecture page.*
