@@ -16,7 +16,7 @@
 
 - Interestingly both the users are developers and so **readyGo** is developer's companion.
 
-- What **readyGo** gives you is based on your applied configuration(a separate section for configurations) it outputs a working project. Working project means you can directly use the project as it is. 
+- What **readyGo** gives you is based on your applied configuration(a separate section for [configurations](https://github.com/JitenPalaparthi/readyGo/wiki/Configurations)) it outputs a working project. Working project means you can directly use the project as it is. 
 
 
  *readGo cooks for you.As your business logic varies , you have to add the required spices according your taste but one thing . **readyGo** is not a template engine, it gives you a working project.*
