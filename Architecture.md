@@ -1,6 +1,6 @@
 ![Architecture](https://github.com/JitenPalaparthi/readyGo/blob/master/architecture.png)
 
-* There are 3 components and 3 static file related stuff in **readyGo** project .All static files are boxed so that **readyGO** cli is a single binary file.
+* There are 3 components and 3 static file related stuff(called as box) in **readyGo** project .All static files are boxed so that **readyGO** cli is a single binary file.
 
 1. Config: Takes the incoming project specification configuration file and stores it in in memory for Generate usage. User has to supply this file through **readyGo** cli tool.
 2. Mappings: Takes mappings file as input and stores in memory for Generate usage
