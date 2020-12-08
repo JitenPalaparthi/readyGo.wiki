@@ -1,6 +1,6 @@
 ## Installing
 
-- At preset readyGo does not support any package manager for installation.
+- At present readyGo does not support any package manager for installation.
 
 - There are two ways to install readyGo
 
@@ -30,3 +30,12 @@
 
    # it returns readyGo  v0.0.3
    ```
+2. Download the latest source code from [readyGo source code](https://github.com/JitenPalaparthi/readyGo) .
+ - ``` git clone https://github.com/JitenPalaparthi/readyGo.git ```
+ - Make sure go is installed in your machine.
+ - Go to the download directory 
+ - ``` go build -o readyGo main.go ```
+ - readyGo binary will be generated.
+ - ``` ./readyGo version ```
+ - It returns readyGo v0.0.3
+
