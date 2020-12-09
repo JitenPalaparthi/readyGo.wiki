@@ -4,9 +4,9 @@
 
 - There are two ways to install readyGo
 
-1. ### Download the latest release from the release page.
+### 1. Download the latest release from the release page.
    
-   #### [releases](https://github.com/JitenPalaparthi/readyGo/releases/)
+   #### [all releases are here](https://github.com/JitenPalaparthi/readyGo/releases/)
 
 - For Linux & Mac
 
@@ -31,7 +31,7 @@
 
    # it returns readyGo  v0.0.3
    ```
-2. ### Compiling from source
+### 2. Compiling from source
 
    If you just want to build from source for whatever reason, follow these steps:
 
