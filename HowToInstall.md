@@ -4,10 +4,11 @@
 
 - There are two ways to install readyGo
 
-1. Download the latest release from the release page.
-   ### [releases](https://github.com/JitenPalaparthi/readyGo/releases/)
+1. ### Download the latest release from the release page.
+   
+   #### [releases](https://github.com/JitenPalaparthi/readyGo/releases/)
 
-- How to in Linux and in Mac
+- For Linux & Mac
 
    ```
    # make sure the version and OS and its type 
@@ -30,12 +31,30 @@
 
    # it returns readyGo  v0.0.3
    ```
-2. Download the latest source code from [readyGo source code](https://github.com/JitenPalaparthi/readyGo) .
- - ``` git clone https://github.com/JitenPalaparthi/readyGo.git ```
- - Make sure go is installed in your machine.
- - Go to the download directory 
- - ``` go build -o readyGo main.go ```
- - readyGo binary will be generated.
- - ``` ./readyGo version ```
- - It returns readyGo v0.0.3
+2. ### Compiling from source
 
+   If you just want to build from source for whatever reason, follow these steps:
+
+   #### Clone:
+
+   ``` 
+   git clone https://github.com/JitenPalaparthi/readyGo.git 
+
+   cd readyGo
+   ```
+
+   #### Get the dependencies:
+
+   ```
+   go get ./...
+   ```
+   #### Build:
+
+   ```
+   go build -o readyGo .
+   ```
+   #### Verify it:
+
+   ```
+   ./readyGo --version
+   ```
