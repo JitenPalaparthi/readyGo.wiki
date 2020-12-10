@@ -1,6 +1,6 @@
 ## Installing
 
-- At present readyGo does not support any package manager for installation, yet there are few ways to do that.
+- At present readyGo does not support any package manager for Mac and Windows, yet there are few ways to do that.
 
 - Any versions other than 64 bit of Linux,Windows and Mac , should be compiled from the source.
 
