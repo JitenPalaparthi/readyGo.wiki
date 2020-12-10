@@ -226,19 +226,18 @@ _json to yaml conversion online. The credit goes to https://www.json2yaml.com/_
             "opType": "multiple-file-templates",
             "src": "templates/interfaces",
             "dst": "interfaces",
-             "ext":".go"    // If nothing is taken , automatically it takes .go. 
+             "ext":".go"    
         },
         {
             "opType": "multiple-file-templates",
             "src": "templates/database/mongo/db",
             "dst": "database",
-            "ext":"go"     // If . is not given it understands that . is required for the ext and prefix it to the extension like .go
+            "ext":"go" 
         },
         {
             "opType": "multiple-file-templates",
             "src": "templates/http/handlers",
-            "dst": "handlers"
-            // "ext":".proto" extension is not a mandatory key.
+            "dst": "handlers"         
         },
         {
             "opType": "single-file-templates",
@@ -330,4 +329,10 @@ _json to yaml conversion online. The credit goes to https://www.json2yaml.com/_
     ]
 }
 ```
+
+- "ext" is not a mandatory filed in mappings json.
+- If no ext is given automatically it taks .go as the file extension.
+- if . is not given in extension, automatically . is prefixed to the extension.
+
+
 *Note:Explanation of config and mapping files are in the architecture page.*
