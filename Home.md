@@ -1,6 +1,6 @@
 # Welcome to readyGo.
 
-*The phylosophy behind readyGo is "A Simple configuration should give a working project.".*
+*The philosophy behind readyGo is "A Simple configuration should give a working project.".*
 
 * [Overview](https://github.com/JitenPalaparthi/readyGo/wiki/Overview)
 * [Architecture](https://github.com/JitenPalaparthi/readyGo/wiki/Architecture)
