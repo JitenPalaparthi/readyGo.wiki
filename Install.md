@@ -6,9 +6,39 @@
 
 - readyGo binaries are given as .deb,.rpm and .apk package formats for different Linux OS types.
 
-#### - For deb/rpm:
+#### - For deb/rpm/apk:
 
-- Download the .deb or .rpm from the [releases page](https://github.com/JitenPalaparthi/readyGo/releases/) and install with ``` dpkg -i ``` and ``` rpm -i ``` respectively.
+- Download the .deb or .rpm from the [releases page](https://github.com/JitenPalaparthi/readyGo/releases/) . To install follow the below steps respectively
+
+- To use .deb package like in Ubuntu
+
+   ``` 
+   dpkg -i readyGo_vX.X.X_amd64.deb
+   
+   # To Verify
+   
+   readyGo version
+
+   ```
+- To use .rpm package like in centOS
+
+   ``` 
+   rpm -i readyGo_vX.X.X_amd64.rpm
+   
+   # To Verify
+   
+   readyGo version
+
+   ```
+- To use .apk package like in Alpine
+   ```
+   apk add --allow-untrusted readyGo_vX.X.X_amd64.apk
+   
+   # To Verify
+
+   readyGo version
+
+   ```
 
 - For Linux & Mac [download from releases page](https://github.com/JitenPalaparthi/readyGo/releases/) (respective versions)
 
