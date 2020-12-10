@@ -40,16 +40,16 @@
 
    ```
 
-- For Linux & Mac [download from releases page](https://github.com/JitenPalaparthi/readyGo/releases/) (respective versions)
+- For Mac [download from releases page](https://github.com/JitenPalaparthi/readyGo/releases/) (respective versions)
 
    ```
    # make sure the version and OS and its type 
 
-   sudo gzip -d readyGo_v0.0.3_linux_amd64.gz
+   sudo tar -xzvf readyGo_vX.X.X_Darwin_x86_64.tar.gz
 
-   mv readyGo_v0.0.3_linux_amd64 readyGo
+   mv readyGo_vX.X.X_Darwin_x86_64 readyGo
 
-   sudp mv readyGo /usr/local/bin
+   sudo mv readyGo /usr/local/bin
 
    cd /usr/local/bin
 
@@ -77,7 +77,7 @@
    # it returns readyGo  vX.X.X
    ```
  
-### - Compiling from source
+#### - Compiling from source
 
    If you just want to build from source for whatever reason, may be you want the binary for arm processor etc, follow these steps:
 
