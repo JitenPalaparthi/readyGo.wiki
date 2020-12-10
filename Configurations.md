@@ -219,22 +219,26 @@ _json to yaml conversion online. The credit goes to https://www.json2yaml.com/_
         {
             "opType": "multiple-file-templates",
             "src": "templates/models",
-            "dst": "models"
+            "dst": "models",
+            "ext":".go"
         },
         {
             "opType": "multiple-file-templates",
             "src": "templates/interfaces",
-            "dst": "interfaces"
+            "dst": "interfaces",
+             "ext":".go"    // If nothing is taken , automatically it takes .go. 
         },
         {
             "opType": "multiple-file-templates",
             "src": "templates/database/mongo/db",
-            "dst": "database"
+            "dst": "database",
+            "ext":"go"     // If . is not given it understands that . is required for the ext and prefix it to the extension like .go
         },
         {
             "opType": "multiple-file-templates",
             "src": "templates/http/handlers",
             "dst": "handlers"
+            // "ext":".proto" extension is not a mandatory key.
         },
         {
             "opType": "single-file-templates",

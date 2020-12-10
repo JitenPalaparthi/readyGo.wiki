@@ -8,7 +8,7 @@
 
 #### - For deb/rpm/apk:
 
-- Download the .deb or .rpm from the [releases page](https://github.com/JitenPalaparthi/readyGo/releases/) . To install follow the below steps respectively
+- Download the .deb or .rpm or .apk from the [releases page](https://github.com/JitenPalaparthi/readyGo/releases/) . To install follow the below steps respectively
 
 - To use .deb package like in Ubuntu
 
@@ -78,7 +78,9 @@
    ``` 
    # Download windows compatible version
 
-   # Extract the file, rename it to readyGo.exe
+   # open PowerShell. Make sure tar is installed , latest version of Windows 10 usually comes with tar tool for PowerShell.
+
+   tar -xzvf readyGo_vX.X.X_Windows_x86_64.tar.gz
 
    # Add it to path environment
 
