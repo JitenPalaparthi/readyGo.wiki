@@ -17,7 +17,11 @@
    
    # To Verify
    
-   readyGo version
+   readyGo version 
+
+   # it returns readyGo  vX.X.X
+
+   # vX.X.X means the version you download.
 
    ```
 - To use .rpm package like in centOS
@@ -27,7 +31,12 @@
    
    # To Verify
    
-   readyGo version
+   readyGo version 
+
+   # it returns readyGo  vX.X.X
+
+   # vX.X.X means the version you download.
+
 
    ```
 - To use .apk package like in Alpine
@@ -36,7 +45,11 @@
    
    # To Verify
 
-   readyGo version
+   readyGo version 
+
+   # it returns readyGo  vX.X.X
+
+   # vX.X.X means the version you download.
 
    ```
 
@@ -47,21 +60,18 @@
 
    sudo tar -xzvf readyGo_vX.X.X_Darwin_x86_64.tar.gz
 
-   mv readyGo_vX.X.X_Darwin_x86_64 readyGo
-
    sudo mv readyGo /usr/local/bin
 
-   cd /usr/local/bin
-
-   sudo chown 777 readyGo
-
-   # go to home directory 
-
-   cd ~
+   # To Verify
 
    readyGo version 
 
+   # Based on your settings at times Mac does not allow to install executables from third party vendors. If so, goto settings and make sure to enable readyGo binary to work
+
    # it returns readyGo  vX.X.X
+
+   # vX.X.X means the version you download.
+
    ```
 - For Windows  [download from releases page](https://github.com/JitenPalaparthi/readyGo/releases/) (respective versions)
  
