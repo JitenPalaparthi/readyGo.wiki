@@ -335,7 +335,7 @@ _json to yaml conversion online. The credit goes to https://www.json2yaml.com/_
 
 - "http_sql_pg":This key is used to create directories, static-files,single-file-templates,multiple-file-templates for http+sql+postgres specific project type.
 
-- As a plugin developer, if you want to add a new type of the project , example grpc+mongo then you have to create your own mappings and corrospinding opType , src and dst entries respectively.
+- As a plugin developer, if you want to add a new type of the project , example grpc+mongo then you have to create a new mappings key(lets say "grpc_mongo") and corrospinding opType , src and dst entries respectively.
 
 - "opType":"directories" creates directories, if they dont exist.
 
