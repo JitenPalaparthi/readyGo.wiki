@@ -1,10 +1,8 @@
 # User applied Configuration
 
-- There are **two kinds of configurations** in **readyGo** project, They are configs(User inputs this config in any name they want) and mappings.
-
     **Configs:** Configuration that is used for the creating desired project.This configuration is applied by the end user through CLI.The name of the config file is decided by the user , as user creates the file and apply it using **readyGo** CLI.
 
-- Here is the simple **json configuration for http & mongo** project for 1st kind of configuration.
+- Here is the simple **json configuration for http & mongo** project.
 
 ``` json
 {

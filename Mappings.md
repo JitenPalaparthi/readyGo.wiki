@@ -1,8 +1,6 @@
 # Mappings Configuration
 
-- There are **two kinds of configurations** in **readyGo** project, They are configs(User inputs this config in any name they want) and mappings.
-
-    **Mappings:** Configuration that is used for the pipeline mappings for each specific type of the project.This configuration is used by the template developer, currently the developers developing readyGo project.The name of the file is mappings.json. This will not be applied but developer can change it according to file generation requirements.Changing of mappings happen in rare cases as and when developer has a special requirement in their project.
+**Mappings:** Configuration that is used for the pipeline mappings for each specific type of the project.This configuration is used by the template developer, currently the developers developing readyGo project.The name of the file is mappings.json. This will not be applied but developer can change it according to file generation requirements.Changing of mappings happen in rare cases as and when developer has a special requirement in their project.
 
 - The name of the mappings file is standard in **readyGo**. That means unlike user supplied configs file mappings.json doen't change.
 
