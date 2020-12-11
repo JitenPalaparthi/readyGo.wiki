@@ -1,6 +1,6 @@
 # User applied Configuration
 
-    **Configs:** Configuration that is used for the creating desired project.This configuration is applied by the end user through CLI.The name of the config file is decided by the user , as user creates the file and apply it using **readyGo** CLI.
+  **Configs:** Configuration that is used for the creating desired project.This configuration is applied by the end user through CLI.The name of the config file is decided by the user , as user creates the file and apply it using **readyGo** CLI.
 
 - Here is the simple **json configuration for http & mongo** project.
 
