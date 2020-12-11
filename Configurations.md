@@ -1,12 +1,8 @@
-# Configuration Samples
+# User applied Configuration
 
-- There are **two kinds of configurations** in **readyGo** project.
+- There are **two kinds of configurations** in **readyGo** project, They are configs(User inputs this config in any name they want) and mappings.
 
-    1. **Configs:** Configuration file that has to be applied to generate applications using readyGo cli.
-
-    2. **Mappings:** Configuration that is used for the pipeline mappings for each specific type of the project.This configuration is used by the template developer, currently the developers developing readyGo project.The name of the file is mappings.json. This will not be applied but developer can change it according to file generation requirements.Changing of mappings happen in rare cases as and when developer has a special requirement in their project.
-
-- readyGo supports **json** and **yaml** configurations.
+    **Configs:** Configuration that is used for the creating desired project.This configuration is applied by the end user through CLI.The name of the config file is decided by the user , as user creates the file and apply it using **readyGo** CLI.
 
 - Here is the simple **json configuration for http & mongo** project for 1st kind of configuration.
 
@@ -57,8 +53,6 @@
   ]
 }
 ```
-- Note: Even though "version" is given in the above json and below yaml file, as of now there is no schema validation against any versions of the file.
-
 ### Here is the simple yaml configuration for http | mongo project
 
 
@@ -177,179 +171,27 @@ models:
 ```
 _json to yaml conversion online. The credit goes to https://www.json2yaml.com/_
 
-- Here is the sample mappings configuration **mappings.json file** for 2st kind of configuration.
+- Even though "version" is given in the above json and yaml file, as of now there is no schema validation against any versions of the file.
 
-``` json
-{
-    "http_mongo": [
-        {
-            "opType": "directories",
-            "src": "models",
-            "dst": ""
-        },
-        {
-            "opType": "directories",
-            "src": "interfaces",
-            "dst": ""
-        },
-        {
-            "opType": "directories", 
-            "src": "database",
-            "dst": ""
-        },
-        {
-            "opType": "directories",
-            "src": "handlers",
-            "dst": ""
-        },
-        {
-            "opType": "static-files",
-            "src": "static/databases/mongo/database.static",
-            "dst": "database/database.go"
-        },
-        {
-            "opType": "static-files",
-            "src": "static/containers/Dockerfile",
-            "dst": "Dockerfile"
-        },
-        {
-            "opType": "static-files",
-            "src": "static/helper/helper.static",
-            "dst": "helper/helper.go"
-        },
-        {
-            "opType": "multiple-file-templates",
-            "src": "templates/models",
-            "dst": "models",
-            "ext":".go"
-        },
-        {
-            "opType": "multiple-file-templates",
-            "src": "templates/interfaces",
-            "dst": "interfaces",
-             "ext":".go"    
-        },
-        {
-            "opType": "multiple-file-templates",
-            "src": "templates/database/mongo/db",
-            "dst": "database",
-            "ext":"go" 
-        },
-        {
-            "opType": "multiple-file-templates",
-            "src": "templates/http/handlers",
-            "dst": "handlers"         
-        },
-        {
-            "opType": "single-file-templates",
-            "src": "templates/config",
-            "dst": "application.json"
-        },
-        {
-            "opType": "single-file-templates",
-            "src": "templates/main",
-            "dst": "main.go"
-        },
-        {
-            "opType": "single-file-templates",
-            "src": "templates/docker-compose",
-            "dst": "docker-compose.yaml"
-        }
-    ],
-    "http_sql_pg": [
-        {
-            "opType": "directories",
-            "src": "models",
-            "dst": ""
-        },
-        {
-            "opType": "directories",
-            "src": "interfaces",
-            "dst": ""
-        },
-        {
-            "opType": "directories", 
-            "src": "database",
-            "dst": ""
-        },
-        {
-            "opType": "directories",
-            "src": "handlers",
-            "dst": ""
-        },
-        {
-            "opType": "static-files",
-            "src": "static/databases/sql/postgres/database.static",
-            "dst": "database/database.go"
-        },
-        {
-            "opType": "static-files",
-            "src": "static/containers/Dockerfile",
-            "dst": "Dockerfile"
-        },
-        {
-            "opType": "static-files",
-            "src": "static/helper/helper.static",
-            "dst": "helper/helper.go"
-        },
-        {
-            "opType": "multiple-file-templates",
-            "src": "templates/models",
-            "dst": "models"
-        },
-        {
-            "opType": "multiple-file-templates",
-            "src": "templates/interfaces",
-            "dst": "interfaces"
-        },
-        {
-            "opType": "multiple-file-templates",
-            "src": "templates/database/sql/db",
-            "dst": "database"
-        },
-        {
-            "opType": "multiple-file-templates",
-            "src": "templates/http/handlers",
-            "dst": "handlers"
-        },
-        {
-            "opType": "single-file-templates",
-            "src": "templates/config",
-            "dst": "application.json"
-        },
-        {
-            "opType": "single-file-templates",
-            "src": "templates/main",
-            "dst": "main.go"
-        },
-        {
-            "opType": "single-file-templates",
-            "src": "templates/docker-compose",
-            "dst": "docker-compose.yaml"
-        }
-    ]
-}
-```
-- mappings are key,Value based (yes json itself is). What that means here is from the above mappings.json file, we have two keys at the root.
+- kind: This is to define, what kind of output project that this configuration is for. Example http | grpc | cloudEvent etc.
 
--  "http_mongo": This key is used to create directories, static-files,single-file-templates,multiple-file-templates for http+mongo specific project type.
+- project: The name of the output project.
 
-- "http_sql_pg":This key is used to create directories, static-files,single-file-templates,multiple-file-templates for http+sql+postgres specific project type.
+- databaseSpec: This specs is to define database related specs. Like database connection information and name of the database.
 
-- As a plugin developer, if you want to add a new type of the project , example grpc+mongo then you have to create a new mappings key(lets say "grpc_mongo") and corrospinding opType , src and dst entries respectively.
+- apiSpec: This specs is to define http | grpc | cloudEvent specs. If http what is the port that it has to use , what is the api version that has to be maintained etc.
 
-- "opType":"directories" creates directories, if they dont exist.
+- models: This is to define all models that are going to be used in the project. Model is a key component in this project as based on model the who project is designed. You can create as many models as required.
 
--  "opType": "static-files" creates/ copies file from source to destination. Usually files those dont need of any template data manuplation,  copied as it is are called as static-files. Example there database connection container files, helper packages etc.
+  - name: Name of the model. It should be a valid GoLang identifier. If not the linter returns the error during generation. The first letter is automatically taken as upper-case even it is defined in lower-case.
 
--  "opType": "single-file-templates" creates only one file. Any time one file to be created from a template, it must be "single-file-template". Example Dockerfile, main.go etc.
+  - fields: This is to define all fields for model.
 
--  "opType": "multiple-file-templates" creates multiple files based on number of models given in the user config(The config supplied by the user). Example models,handlers, databases create more than one file in each directory. each model has one file, each model from config creates one file each handlers, each model in config creates one file each in databases etc.
+    - name: Name of the filed in the model.It must be a valid go identifier.If not the linter returns the error during generation. The first letter is automatically taken as upper-case even it is defined in lower-case.
+    
+    - type: Type of the field. Currently it supports only go primitive types. string, int , float32 etc.
 
-- "dst" field is "" that means the destination is root.
+    - isKey: This is to define whether this particular field is a key field. That means while generating database methods, **readyGo* creates a special method so that this any record with this field cannot be re-created or updated. Ensures to maintain unique record. User can create as many isKey=true fields as required.
 
-- "ext" is not a mandatory filed in mappings json.
+    - validateExp: This is to add in the Validation logic for this model.User has to give respective regular expression in order it to validate. RegEx must be go specific.
 
-- If no ext is given automatically it taks .go as the file extension.
-
-- if . is not given in ext, automatically . is prefixed to the extension.
