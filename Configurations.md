@@ -57,6 +57,7 @@
   ]
 }
 ```
+- Note: Even though "version" is given in the above json and below yaml file, as of now there is no schema validation against any versions of the file.
 
 ### Here is the simple yaml configuration for http | mongo project
 
