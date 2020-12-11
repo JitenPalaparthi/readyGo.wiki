@@ -329,10 +329,21 @@ _json to yaml conversion online. The credit goes to https://www.json2yaml.com/_
     ]
 }
 ```
+- "opType":"directories" creates directories, if they dont exist.
+
+-  "opType": "static-files" creates/ copies file from source to destination. Usually files those dont need of any template data manuplation,  copied as it is are called as static-files. Example there database connection container files, helper packages etc.
+
+-  "opType": "single-file-templates" creates only one file. Any time one file to be created from a template, it must be "single-file-template". Example Dockerfile, main.go etc.
+
+-  "opType": "multiple-file-templates" creates multiple files based on number of models given in the user config(The config supplied by the user). Example models,handlers, databases create more than one file in each directory. each model has one file, each model from config creates one file each handlers, each model in config creates one file each in databases etc.
+
+- "dst" field is "" that means the destination is root.
 
 - "ext" is not a mandatory filed in mappings json.
+
 - If no ext is given automatically it taks .go as the file extension.
-- if . is not given in extension, automatically . is prefixed to the extension.
+
+- if . is not given in ext, automatically . is prefixed to the extension.
 
 
 *Note:Explanation of config and mapping files are in the architecture page.*
