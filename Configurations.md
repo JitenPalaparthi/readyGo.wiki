@@ -329,6 +329,14 @@ _json to yaml conversion online. The credit goes to https://www.json2yaml.com/_
     ]
 }
 ```
+- mappings are key,Value based (yes json itself is). What that means here is from the above mappings.json file, we have two keys at the root.
+
+-  "http_mongo": This key is used to create directories, static-files,single-file-templates,multiple-file-templates for http+mongo specific project type.
+
+- "http_sql_pg":This key is used to create directories, static-files,single-file-templates,multiple-file-templates for http+sql+postgres specific project type.
+
+- As a plugin developer, if you want to add a new type of the project , example grpc+mongo then you have to create your own mappings and corrospinding opType , src and dst entries respectively.
+
 - "opType":"directories" creates directories, if they dont exist.
 
 -  "opType": "static-files" creates/ copies file from source to destination. Usually files those dont need of any template data manuplation,  copied as it is are called as static-files. Example there database connection container files, helper packages etc.
