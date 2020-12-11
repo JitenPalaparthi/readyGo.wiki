@@ -344,6 +344,3 @@ _json to yaml conversion online. The credit goes to https://www.json2yaml.com/_
 - If no ext is given automatically it taks .go as the file extension.
 
 - if . is not given in ext, automatically . is prefixed to the extension.
-
-
-*Note:Explanation of config and mapping files are in the architecture page.*
