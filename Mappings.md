@@ -4,7 +4,7 @@
 
 - The name of the mappings file is standard in **readyGo**. That means unlike user supplied configs file mappings.json doen't change.
 
-- Here is the sample mappings configuration **mappings.json file**.
+- Here is the sample mappings configuration **mappings.json** file.
 
 ``` json
 {
