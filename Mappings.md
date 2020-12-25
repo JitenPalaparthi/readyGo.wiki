@@ -30,57 +30,59 @@
             "dst": ""
         },
         {
+            "opType": "directories",
+            "src": "protos",
+            "dst": ""
+        },
+        {
             "opType": "static-files",
-            "src": "static/databases/mongo/database.static",
+            "src": "static/common/databases/mongo/database.static",
             "dst": "database/database.go"
         },
         {
             "opType": "static-files",
-            "src": "static/containers/Dockerfile",
-            "dst": "Dockerfile"
-        },
-        {
-            "opType": "static-files",
-            "src": "static/helper/helper.static",
+            "src": "static/http/helper/helper.static",
             "dst": "helper/helper.go"
         },
         {
             "opType": "multiple-file-templates",
-            "src": "templates/models",
-            "dst": "models",
-            "ext":".go"
+            "src": "templates/common/models",
+            "dst": "models"
         },
         {
             "opType": "multiple-file-templates",
-            "src": "templates/interfaces",
-            "dst": "interfaces",
-             "ext":".go"    
+            "src": "templates/common/interfaces",
+            "dst": "interfaces"
         },
         {
             "opType": "multiple-file-templates",
-            "src": "templates/database/mongo/db",
-            "dst": "database",
-            "ext":"go" 
+            "src": "templates/common/database/mongo/db",
+            "dst": "database"
         },
         {
             "opType": "multiple-file-templates",
             "src": "templates/http/handlers",
-            "dst": "handlers"         
+            "dst": "handlers"
         },
         {
             "opType": "single-file-templates",
-            "src": "templates/config",
+            "src": "templates/common/config",
             "dst": "application.json"
         },
         {
             "opType": "single-file-templates",
-            "src": "templates/main",
+            "src": "templates/http/main",
             "dst": "main.go"
         },
         {
             "opType": "single-file-templates",
-            "src": "templates/docker-compose",
+            "src": "templates/common/docker-compose",
             "dst": "docker-compose.yaml"
+        },
+        {
+            "opType": "single-file-templates",
+            "src": "templates/common/Dockerfile",
+            "dst": "Dockerfile"
         }
     ],
     "http_sql_pg": [
@@ -105,33 +107,33 @@
             "dst": ""
         },
         {
+            "opType": "directories",
+            "src": "protos",
+            "dst": ""
+        },
+        {
             "opType": "static-files",
-            "src": "static/databases/sql/postgres/database.static",
+            "src": "static/common/databases/sql/postgres/database.static",
             "dst": "database/database.go"
         },
         {
             "opType": "static-files",
-            "src": "static/containers/Dockerfile",
-            "dst": "Dockerfile"
-        },
-        {
-            "opType": "static-files",
-            "src": "static/helper/helper.static",
+            "src": "static/http/helper/helper.static",
             "dst": "helper/helper.go"
         },
         {
             "opType": "multiple-file-templates",
-            "src": "templates/models",
+            "src": "templates/common/models",
             "dst": "models"
         },
         {
             "opType": "multiple-file-templates",
-            "src": "templates/interfaces",
+            "src": "templates/common/interfaces",
             "dst": "interfaces"
         },
         {
             "opType": "multiple-file-templates",
-            "src": "templates/database/sql/db",
+            "src": "templates/common/database/sql/db",
             "dst": "database"
         },
         {
@@ -141,18 +143,101 @@
         },
         {
             "opType": "single-file-templates",
-            "src": "templates/config",
+            "src": "templates/common/config",
             "dst": "application.json"
         },
         {
             "opType": "single-file-templates",
-            "src": "templates/main",
+            "src": "templates/http/main",
             "dst": "main.go"
         },
         {
             "opType": "single-file-templates",
-            "src": "templates/docker-compose",
+            "src": "templates/common/docker-compose",
             "dst": "docker-compose.yaml"
+        },
+        {
+            "opType": "single-file-templates",
+            "src": "templates/common/Dockerfile",
+            "dst": "Dockerfile"
+        }
+    ],
+    "grpc_mongo": [
+        {
+            "opType": "directories",
+            "src": "models",
+            "dst": ""
+        },
+        {
+            "opType": "directories",
+            "src": "interfaces",
+            "dst": ""
+        },
+        {
+            "opType": "directories", 
+            "src": "database",
+            "dst": ""
+        },
+        {
+            "opType": "directories",
+            "src": "handlers",
+            "dst": ""
+        },
+        {
+            "opType": "directories",
+            "src": "protos",
+            "dst": ""
+        },
+        {
+            "opType": "static-files",
+            "src": "static/common/databases/mongo/database.static",
+            "dst": "database/database.go"
+        },
+        {
+            "opType": "static-files",
+            "src": "static/http/helper/helper.static",
+            "dst": "helper/helper.go"
+        },
+        {
+            "opType": "multiple-file-templates",
+            "src": "templates/common/models",
+            "dst": "models"
+        },
+        {
+            "opType": "multiple-file-templates",
+            "src": "templates/common/interfaces",
+            "dst": "interfaces"
+        },
+        {
+            "opType": "multiple-file-templates",
+            "src": "templates/common/database/mongo/db",
+            "dst": "database"
+        },
+        {
+            "opType": "multiple-file-templates",
+            "src": "templates/grpc/handlers",
+            "dst": "handlers"
+        },
+         {
+            "opType": "multiple-file-templates",
+            "src": "templates/grpc/protofile",
+            "dst": "protos",
+            "ext":"proto"
+        },
+        {
+            "opType": "single-file-templates",
+            "src": "templates/grpc/main",
+            "dst": "main.go"
+        },
+        {
+            "opType": "single-file-templates",
+            "src": "templates/common/docker-compose",
+            "dst": "docker-compose.yaml"
+        },
+        {
+            "opType": "single-file-templates",
+            "src": "templates/common/Dockerfile",
+            "dst": "Dockerfile"
         }
     ]
 }

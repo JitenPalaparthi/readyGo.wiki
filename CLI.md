@@ -46,6 +46,7 @@
     ``` readyGo apply --filename config_file.yml -t http_mongo --lint=true ```
 
 
-** Note: config_file.yml or config_file.json is the file that user has to crate based on their reqirement **
+
+<em> Note: config_file.yml or config_file.json is the file that user has to crate based on their reqirement <em>
 
 
