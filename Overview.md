@@ -4,7 +4,7 @@
 
 *The phylosophy behind readyGo is "A Simple configuration should give a working project.".*
 
-- **readyGo** is a command line interface( probably the name of readyGo CLI would be readyGo itself) application, it is designed to scaffold creation of different types of go based projects.readyGo is designed for developers in mind. Ideally **readyGo** should provide ready to use application code. The code is generated based on configurations provided by the end user i.e "The great developer :)".
+- **readyGo** is a command line interface( probably the name of readyGo CLI would be readyGo itself) application, it is designed to scaffold creation of different types of go based projects(As of now go, we are in plans to add plugins for Dart , Python etc.).readyGo is designed for developers in mind. Ideally **readyGo** should provide ready to use application code. The code is generated based on configurations provided by the end user i.e "The great developer :)".
 
 - By version 1 release, it will support **http**(as of v0.0.3 supported), **grpc**, **CloudEvents** template engines with various databases **(sql/nosql)**, **pub-sub** and **CloudEvents plugins** and probably even more.
 

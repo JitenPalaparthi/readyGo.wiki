@@ -2,7 +2,9 @@
 
   **Configs:** Configuration that is used for the creating desired project.This configuration is applied by the end user through CLI.The name of the config file is decided by the user , as user creates the file and apply it using **readyGo** CLI.
 
-- Here is the simple **json configuration for http & mongo** project.
+- The documentation convers sample configurations for **http & grpc** services.
+
+- The below is the simple **json configuration for http & mongo** project.
 
 ``` json
 {
@@ -20,38 +22,41 @@
     "version": "v1"
   },
   "models": [
-    {
-      "name": "person",
-      "fields": [
-        {
-          "name": "name",
-          "type": "string",
-          "isKey": true
-        },
-        {
-          "name": "email",
-          "type": "string",
-          "validateExp": "[a-zA-Z0-9]",
-          "isKey": true
-        },
-        {
-          "name": "mobile",
-          "type": "string"
-        },
-        {
-          "name": "status",
-          "type": "string"
-        },
-        {
-          "name": "last_Modified",
-          "type": "string"
-        }
-      ]
-    }
-  ]
+      {
+        "name": "product",
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "isKey": true
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "validateExp": "[a-zA-Z0-9]"
+          },
+          {
+            "name": "refNo",
+            "type": "long"
+          },
+          {
+            "name": "hasStock",
+            "type": "bool"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "lastModified",
+            "type": "string"
+          }
+        ]
+      }
+    ]
 }
 ```
-### Here is the simple yaml configuration for http | mongo project
+### The below is the simple yaml configuration for http | mongo project
 
 
 ``` yaml
@@ -68,24 +73,26 @@ apiSpec:
   port: '8082'
   version: v1
 models:
-- name: person
+- name: product
   fields:
   - name: name
     type: string
     isKey: true
-  - name: email
+  - name: description
     type: string
     validateExp: "[a-zA-Z0-9]"
-    isKey: true
-  - name: mobile
-    type: string
+  - name: refNo
+    type: long
+  - name: hasStock
+    type: bool
   - name: status
     type: string
-  - name: last_Modified
+  - name: lastModified
     type: string
+
 ```
 
-### Here is the simple json configuration for http | sql project
+### The below is the simple json configuration for http | sql project
 
 ``` json
 {
@@ -103,39 +110,42 @@ models:
     "version": "v1"
   },
   "models": [
-    {
-      "name": "person",
-      "fields": [
-        {
-          "name": "name",
-          "type": "string",
-          "isKey": true
-        },
-        {
-          "name": "email",
-          "type": "string",
-          "validateExp": "[a-zA-Z0-9]",
-          "isKey": true
-        },
-        {
-          "name": "mobile",
-          "type": "string"
-        },
-        {
-          "name": "status",
-          "type": "string"
-        },
-        {
-          "name": "last_Modified",
-          "type": "string"
-        }
-      ]
-    }
-  ]
+      {
+        "name": "product",
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "isKey": true
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "validateExp": "[a-zA-Z0-9]"
+          },
+          {
+            "name": "refNo",
+            "type": "long"
+          },
+          {
+            "name": "hasStock",
+            "type": "bool"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "lastModified",
+            "type": "string"
+          }
+        ]
+      }
+    ]
 }
 ```
 
-### Here is the simple yaml configuration for http | sql project
+### The below is the simple yaml configuration for http | sql project
 
 ``` yaml
 ---
@@ -151,22 +161,197 @@ apiSpec:
   port: '8083'
   version: v1
 models:
-- name: person
+- name: product
   fields:
   - name: name
     type: string
     isKey: true
-  - name: email
+  - name: description
     type: string
     validateExp: "[a-zA-Z0-9]"
-    isKey: true
-  - name: mobile
-    type: string
+  - name: refNo
+    type: long
+  - name: hasStock
+    type: bool
   - name: status
     type: string
-  - name: last_Modified
+  - name: lastModified
+    type: string
+
+```
+
+### The below is the simple json configuration for grpc | mongo project
+
+``` json
+{
+    "version": "0.1",
+    "kind": "grpc",
+    "project": "productsample",
+    "databaseSpec": {
+      "kind": "mongo",
+      "connectionString": "mongodb://localhost:27017",
+      "name": "sample"
+    },
+    "apiSpec": {
+      "kind": "grpc",
+      "port": "50057",
+      "version": "v1"
+    },
+    "models": [
+      {
+        "name": "product",
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "isKey": true
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "validateExp": "[a-zA-Z0-9]"
+          },
+          {
+            "name": "refNo",
+            "type": "long"
+          },
+          {
+            "name": "hasStock",
+            "type": "bool"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "lastModified",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+```
+### The below is the simple yaml configuration for grpc | mongo project
+
+``` yaml
+---
+version: '0.1'
+kind: grpc
+project: productsample
+databaseSpec:
+  kind: mongo
+  connectionString: mongodb://localhost:27017
+  name: sample
+apiSpec:
+  kind: grpc
+  port: '50057'
+  version: v1
+models:
+- name: product
+  fields:
+  - name: name
+    type: string
+    isKey: true
+  - name: description
+    type: string
+    validateExp: "[a-zA-Z0-9]"
+  - name: refNo
+    type: long
+  - name: hasStock
+    type: bool
+  - name: status
+    type: string
+  - name: lastModified
     type: string
 ```
+
+### The below is the simple json configuration for grpc | mongo project
+
+``` json
+{
+  "version": "0.1",
+  "kind": "grpc",
+  "project": "sql_sample",
+  "databaseSpec": {
+    "kind": "sql",
+    "connectionString": "user=jiten  password=admin host=localhost port=5432 dbname=sample",
+    "name": "sample"
+  },
+  "apiSpec": {
+    "kind": "grpc",
+    "port": "8083",
+    "version": "v1"
+  },
+    "models": [
+      {
+        "name": "product",
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "isKey": true
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "validateExp": "[a-zA-Z0-9]"
+          },
+          {
+            "name": "refNo",
+            "type": "long"
+          },
+          {
+            "name": "hasStock",
+            "type": "bool"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "lastModified",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+```
+### The below is the simple yaml configuration for grpc | mongo project
+
+``` yaml
+---
+version: '0.1'
+kind: grpc
+project: sql_sample
+databaseSpec:
+  kind: sql
+  connectionString: user=jiten  password=admin host=localhost port=5432 dbname=sample
+  name: sample
+apiSpec:
+  kind: grpc
+  port: '8083'
+  version: v1
+models:
+- name: product
+  fields:
+  - name: name
+    type: string
+    isKey: true
+  - name: description
+    type: string
+    validateExp: "[a-zA-Z0-9]"
+  - name: refNo
+    type: long
+  - name: hasStock
+    type: bool
+  - name: status
+    type: string
+  - name: lastModified
+    type: string
+```
+
 _json to yaml conversion online. The credit goes to https://www.json2yaml.com/_
 
 - Even though "version" is given in the above json and yaml file, as of now there is no schema validation against any versions of the file.

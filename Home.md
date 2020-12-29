@@ -8,6 +8,7 @@
 * [Quick Start](https://github.com/JitenPalaparthi/readyGo/wiki/Quick-Start) (WIP)
 * [readyGo CLI](https://github.com/JitenPalaparthi/readyGo/wiki/CLI)
 * [User Configuration](https://github.com/JitenPalaparthi/readyGo/wiki/Configurations)
+* [Data Types Specifications](https://github.com/JitenPalaparthi/readyGo/wiki/DataTypes)
 * [Mappings Configuration](https://github.com/JitenPalaparthi/readyGo/wiki/Mappings)
 * [Versions & Downloads](https://github.com/JitenPalaparthi/readyGo/releases/)
 * [How to contribute](https://github.com/JitenPalaparthi/readyGo/wiki/Contributions) (WIP)
