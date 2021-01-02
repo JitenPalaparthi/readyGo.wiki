@@ -10,4 +10,4 @@
 
 - There is a quick start video here. Please watch the below video to know more information. 
   
-[![click on this readyGo quick start](https://github.com/JitenPalaparthi/readyGo/blob/master/assets/ReadyGoBold-QuickStart.png)](https://youtu.be/aSYy2BxCj1I "readyGo quick start video")
+- [![click on this readyGo quick start](https://github.com/JitenPalaparthi/readyGo/blob/master/assets/ReadyGoBold-QuickStart.png)](https://youtu.be/aSYy2BxCj1I "readyGo quick start video")
