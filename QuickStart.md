@@ -9,5 +9,6 @@
 - Run the following command to create http_mongo project ``` readyGo apply -f your_http_mongo_configuration_file.json -t http_mongo ```
 
 - There is a quick start video here. Please watch the below video to know more information. 
-
-[![readyGo quick start](https://github.com/JitenPalaparthi/readyGo/blob/master/assets/ReadyGoBold-QuickStart.png)](https://youtu.be/aSYy2BxCj1I "readyGo quick start video")
+  
+  
+- [![readyGo quick start](https://github.com/JitenPalaparthi/readyGo/blob/master/assets/ReadyGoBold-QuickStart.png)](https://youtu.be/aSYy2BxCj1I "readyGo quick start video")
