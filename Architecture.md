@@ -1,4 +1,4 @@
-![Architecture](https://github.com/JitenPalaparthi/readyGo/blob/master/architecture.png)
+![Architecture](https://github.com/JitenPalaparthi/readyGo/blob/master/assets/architecture.png)
 
 * There are 3 components and 3 static file related stuff(called as box) in **readyGo** project .All static files are boxed so that **readyGO** cli is a single binary file.
 

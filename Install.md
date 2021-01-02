@@ -9,7 +9,7 @@
 #### - For deb/rpm/apk:
 
 - Download the .deb or .rpm or .apk from the [releases page](https://github.com/JitenPalaparthi/readyGo/releases/) . To install follow the below steps respectively
-
+- [watch this video](https://youtu.be/-UBEC7Au5v8)
 - To use .deb package like in Ubuntu
 
    ``` 
