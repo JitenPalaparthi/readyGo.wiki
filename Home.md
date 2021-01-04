@@ -6,6 +6,7 @@
 * [Architecture](https://github.com/JitenPalaparthi/readyGo/wiki/Architecture)
 * [Install](https://github.com/JitenPalaparthi/readyGo/wiki/Install)
 * [Quick Start](https://github.com/JitenPalaparthi/readyGo/wiki/QuickStart)
+* [Demo Videos](https://github.com/JitenPalaparthi/readyGo/wiki/Demos)
 * [readyGo CLI](https://github.com/JitenPalaparthi/readyGo/wiki/CLI)
 * [User Configuration](https://github.com/JitenPalaparthi/readyGo/wiki/Configurations)
 * [Sample Configurations](https://github.com/JitenPalaparthi/readyGo/wiki/SampleConfigurations)
