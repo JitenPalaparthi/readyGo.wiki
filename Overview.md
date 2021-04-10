@@ -8,7 +8,7 @@
 
 - By version 1 release, it will support **http**, **grpc**, **CloudEvents** template engines with various databases **(sql/nosql)**, **pub-sub** and **CloudEvents plugins** and probably even more.
 
-- The present version of **readyGo** is **v0.0.9**. It supports **http+mongodb and http+sql** (Postgres but with simple tweaks ca make it work for others like MySQL, CockroachDb etc..)
+- The present version of **readyGo** is **v0.1.1**. It supports **http+mongodb and http+sql** (with simple tweaks it can work for CockroachDb etc..)
 
 - There are two types of users for **readyGo**
 

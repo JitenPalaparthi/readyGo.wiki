@@ -28,6 +28,9 @@
 
     ``` readyGo apply --filename config_file.yml -t http_mongo ```
 
+- To create http and mongo database with nats support project . If no type is given , the default type is taken as http_mongo
+
+    ``` readyGo apply --filename config_file.yml -t http_mongo_nats ```
 
 - To create http and sql database project . The below command is specific to sql postgres database. Later http_sql_mysql , http_sql_cockroach http_sql_sqlserver , http_sql_oracle etcc will be available
 

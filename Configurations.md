@@ -36,8 +36,8 @@
             "validateExp": "[a-zA-Z0-9]"
           },
           {
-            "name": "refNo",
-            "type": "long"
+            "name": "refNos",
+            "type": "[]long"
           },
           {
             "name": "hasStock",
