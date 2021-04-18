@@ -92,7 +92,7 @@
 -  "http_mongo": This file is used to create directories, static-files,single-file-templates,multiple-file-templates for http+mongo specific project type.
 
 - "http_sql_pg":This file is used to create directories, static-files,single-file-templates,multiple-file-templates for http+sql+postgres specific project type.
-- The supplied projectType through readyGo -t XXXXXXXXXXXXX and the mappings file name must be same. i.e ``` readyGo apply -f mongosample.json -t http_mongo ``` Here the type is http_mongo , hence there should be a file named http_mongo.json in the box/configs/mappings directory.
+- The supplied projectType through readyGo -t XXXXXXXXXXXXX and the mappings file name must be same. i.e ``` readyGo gen -f mongosample.json ``` Here based on the contents of the file(APISpec , DataBaseSpec and MessageingSpec) automatically mapping is picked. If apiSpec.Kind=http and databaseSpec.name=mongo then automatically , http_mongo.json file is picked from the box/configs/mappings directory.
 
 - As a plugin developer, if you want to add a new type of the project , example grpc+mongo then you have to create a new mappings file(lets say "grpc_mongo.json") and corrospinding opType , src and dst entries respectively.
 
