@@ -128,4 +128,8 @@
 ``` wget https://github.com/JitenPalaparthi/readyGo/releases/download/v0.1.3/readyGo_0.1.3_Linux_x86_64.tar.gz
 ```
 
+#### How to install and run; Terminal session
+
+<iframe src="http://showterm.io/7d589848ec11c36abba2e" width="640" height="480"></iframe>
+
 
