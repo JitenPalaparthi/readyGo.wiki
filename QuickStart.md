@@ -10,9 +10,7 @@
 
 - There is a quick start video here. Please watch the below video to know more information. 
   
-- [![click on this readyGo quick start](https://github.com/JitenPalaparthi/readyGo/blob/master/assets/ReadyGoBold-QuickStart.png)](https://youtu.be/aSYy2BxCj1I "readyGo quick start video")
-
 
 - [![click on this How to create http and mongo restful service](https://github.com/JitenPalaparthi/readyGo/blob/master/assets/ReadyGoBold-QuickStart.png)]
-  (http://showterm.io/9b6aebb9a02fcae2005e1 "readyGo terminal session"
+  (http://showterm.io/9b6aebb9a02fcae2005e1 "readyGo terminal session")
   
