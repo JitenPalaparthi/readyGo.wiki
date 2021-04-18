@@ -116,3 +116,16 @@
    ```
    ./readyGo --version
    ```
+#### - How to download and install from command line ;Suitable for tooling
+
+- The below curl and wget collectively gives proper url and then downloads. The below download only .deb latest version
+ 
+ ``` curl -s https://api.github.com/repos/JitenPalaparthi/readyGo/releases/latest | grep "browser_download_url.*deb" | cut -d : -f 2,3 | tr -d \" | wget -qi -
+ ```
+
+ - If you know the version then , you can also download . The below downloads v0.1.3 of readyGo_0.1.3_Linux_x86_64.tar.gz version
+
+``` wget https://github.com/JitenPalaparthi/readyGo/releases/download/v0.1.3/readyGo_0.1.3_Linux_x86_64.tar.gz
+```
+
+
