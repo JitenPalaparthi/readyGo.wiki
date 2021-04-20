@@ -15,5 +15,5 @@
 * [Validation Regular Expressions](https://github.com/JitenPalaparthi/readyGo/wiki/regEx)
 * [Mappings Configuration](https://github.com/JitenPalaparthi/readyGo/wiki/Mappings)
 * [Versions & Downloads](https://github.com/JitenPalaparthi/readyGo/releases/)
-* [How to contribute](https://github.com/JitenPalaparthi/readyGo/wiki/Contributions)
+* [How to Contribute](https://github.com/JitenPalaparthi/readyGo/wiki/Contributions)
 * [FAQs](https://github.com/JitenPalaparthi/readyGo/wiki/FAQ)
