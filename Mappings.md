@@ -4,7 +4,7 @@
 
 - The name of the mappings file is standard in **readyGo**. That means unlike user supplied configs file mappings json files do change.
 
-- Here is the sample mappings configuration **box/configs/mappings/http_mongo.json** file.
+- Here is the sample mappings configuration **box/configs/mappings/xxxxxxxxxxxxxxx** file.
 
 ``` json
 {
@@ -20,7 +20,7 @@
             "dst": ""
         },
         {
-            "opType": "directories", 
+            "opType": "directories",
             "src": "database",
             "dst": ""
         },
@@ -35,54 +35,85 @@
             "dst": ""
         },
         {
+            "opType": "directories",
+            "src": "messaging",
+            "dst": ""
+        },
+        {
+            "opType": "directories",
+            "src": "scripts",
+            "dst": ""
+        },
+        {
             "opType": "static-files",
-            "src": "static/common/databases/sql/postgres/database.static",
+            "src": "lang/go/static/common/databases/mongo/database.static",
             "dst": "database/database.go"
         },
         {
             "opType": "static-files",
-            "src": "static/http/helper/helper.static",
+            "src": "lang/go/static/http/helper/helper.static",
             "dst": "helper/helper.go"
         },
         {
+            "opType": "static-files",
+            "src": "lang/go/static/messaging/nats/connection.static",
+            "dst": "messaging/connection.go"
+        },
+        {
+            "opType": "static-files",
+            "src": "lang/go/static/messaging/nats/messaging.static",
+            "dst": "messaging/messaging.go"
+        },
+        {
+            "opType": "static-files",
+            "src": "lang/go/static/models/models.static",
+            "dst": "models/models.go"
+        },
+        {
             "opType": "multiple-file-templates",
-            "src": "templates/common/models",
+            "src": "lang/go/templates/common/models",
             "dst": "models"
         },
         {
             "opType": "multiple-file-templates",
-            "src": "templates/common/interfaces",
+            "src": "lang/go/templates/common/interfaces",
             "dst": "interfaces"
         },
         {
             "opType": "multiple-file-templates",
-            "src": "templates/common/database/sql/db",
+            "src": "lang/go/templates/common/database/mongo/db",
             "dst": "database"
         },
         {
             "opType": "multiple-file-templates",
-            "src": "templates/http/handlers",
+            "src": "lang/go/templates/grpc/handlers",
             "dst": "handlers"
         },
         {
-            "opType": "single-file-templates",
-            "src": "templates/common/config",
-            "dst": "application.json"
+            "opType": "multiple-file-templates",
+            "src": "lang/go/templates/grpc/protofile",
+            "dst": "protos",
+            "ext": "proto"
         },
         {
             "opType": "single-file-templates",
-            "src": "templates/http/main",
+            "src": "lang/go/templates/grpc/main",
             "dst": "main.go"
         },
         {
             "opType": "single-file-templates",
-            "src": "templates/common/docker-compose",
+            "src": "lang/go/templates/common/docker-compose",
             "dst": "docker-compose.yaml"
         },
         {
             "opType": "single-file-templates",
-            "src": "templates/common/Dockerfile",
+            "src": "lang/go/templates/common/Dockerfile",
             "dst": "Dockerfile"
+        },
+        {
+            "opType": "exec",
+            "src": "lang/go/templates/common/init.exec",
+            "dst": "scripts/init.sh"
         }
     ]
 }
@@ -103,6 +134,8 @@
 -  "opType": "single-file-templates" creates only one file. Any time one file to be created from a template, it must be "single-file-template". Example Dockerfile, main.go etc.
 
 -  "opType": "multiple-file-templates" creates multiple files based on number of models given in the user config(The config supplied by the user). Example models,handlers, databases create more than one file in each directory. each model has one file, each model from config creates one file each handlers, each model in config creates one file each in databases etc.
+
+- "opType": "exec" creates a file and it is supposed to be a shell script file or a bat file. Example of this file is once the project is created , the readyGo runtime may have to execute few commands or some shell scripts. Examples are the ``` git init ``` should run , or ``` go mod init project_name ```. 
 
 - "dst" field is "" that means the destination is root.
 
