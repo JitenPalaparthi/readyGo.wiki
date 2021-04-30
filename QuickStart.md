@@ -6,7 +6,7 @@
 
 - Make sure that respective db is ready , up and running. i.e mongodb or postgres.
 
-- Run the following command to create http_mongo project ``` readyGo gen -f your_http_mongo_configuration_file.json -t ```
+- Run the following command to create http_mongo project ``` readyGo gen -f your_http_mongo_configuration_file.json ```
 
 - There is a quick start video here. Please watch the below video to know more information. 
   
