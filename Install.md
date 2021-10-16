@@ -130,7 +130,7 @@
 
 #### How to install and run; Terminal session
 
-- [![Clock on How to Install and runc ](https://github.com/JitenPalaparthi/readyGo/blob/master/assets/ReadyGoBold-QuickStart.png)](http://showterm.io/7d589848ec11c36abba2e "readyGo terminal session")
+- [![Clock on How to Install and runc ](https://github.com/JitenPalaparthi/readyGo/blob/main/assets/ReadyGoBold-QuickStart.png)](http://showterm.io/7d589848ec11c36abba2e "readyGo terminal session")
 
 
 
