@@ -11,5 +11,5 @@
 - There is a quick start video here. Please watch the below video to know more information. 
   
 
-- [![click on this How to create http and mongo restful service](https://github.com/JitenPalaparthi/readyGo/blob/master/assets/ReadyGoBold-QuickStart.png)](http://showterm.io/9b6aebb9a02fcae2005e1 "readyGo terminal session")
+- [![click on this How to create http and mongo restful service](https://github.com/JitenPalaparthi/readyGo/blob/main/assets/ReadyGoBold-QuickStart.png)](http://showterm.io/9b6aebb9a02fcae2005e1 "readyGo terminal session")
   
