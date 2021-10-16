@@ -1,4 +1,4 @@
-<img src="https://github.com/JitenPalaparthi/readyGo/blob/master/assets/readyGoBlue.png" width="400">
+<img src="https://github.com/JitenPalaparthi/readyGo/blob/main/assets/readyGoBlue.png" width="400">
 
 # Overview
 
