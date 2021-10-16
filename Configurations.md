@@ -325,7 +325,7 @@ models:
 
 _json to yaml conversion online. The credit goes to https://www.json2yaml.com/_
 
-- All valid, example configuration files are located here https://github.com/JitenPalaparthi/readyGo/tree/master/misc/test_configs
+- All valid, example configuration files are located here https://github.com/JitenPalaparthi/readyGo/tree/main/misc/test_configs
 
 - Even though "version" is given in the above json and yaml file, as of now there is no schema validation against any versions of the file.
 
